@@ -1,0 +1,17 @@
+{
+  "corelibs_version": "1.23.5",
+  "dnslibs_version": "2.10.1",
+  "sciter_base_api_version": "2.1.887",
+  "sciter_adblocker_version": "10.0.12",
+  "sciter_sdk_version": "6.0.3.18",
+  "sciter_frontend_version": "10.0.12",
+  "sciter_schema_version": "1.139.0",
+  "flm_version": "2.3.9",
+  "crash_reporter_version": "2.1.86",
+  "updater_version": "2.1.133",
+  "utils_version": "2.4.295",
+  "utils_base_version": "1.1.134",
+  "utils_ui_version": "1.0.81",
+  "utils_ui_platform_dependent_version": "1.0.28",
+  "build_date": "2026-12-01 22:16:45"
+}
